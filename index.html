@@ -1,0 +1,889 @@
+<html lang="zh-CN">
+<head>
+    <meta content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0" name="viewport">
+    <meta content="yes" name="apple-mobile-web-app-capable">
+    <meta content="yes" name="apple-touch-fullscreen">
+    <meta content="black" name="apple-mobile-web-app-status-bar-style">
+    <meta content="320" name="MobileOptimized">
+    <title></title>
+    <style>
+        .container {
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .dot {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: #000;
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            margin: auto;
+        }
+
+        .dot-3 {
+            background-color: #f74d75;
+        }
+
+        .dot-2 {
+            background-color: #10beae;
+        }
+
+        .dot-1 {
+            background-color: #ffe386;
+        }
+
+        .dot-3 {
+            background-color: #f74d75;
+            animation: dot-3-move 2s ease infinite;
+        }
+
+        @keyframes  dot-3-move {
+            20% {
+                transform: scale(1)
+            }
+
+            45% {
+                transform: translateY(-18px) scale(.45)
+            }
+
+            60% {
+                transform: translateY(-25px) scale(.45)
+            }
+
+            80% {
+                transform: translateY(-25px) scale(.45)
+            }
+
+            100% {
+                transform: translateY(0px) scale(1)
+            }
+        }
+
+        .dot-2 {
+            background-color: #10beae;
+            animation: dot-2-move 2s ease infinite;
+        }
+
+        .dot-1 {
+            background-color: #ffe386;
+            animation: dot-1-move 2s ease infinite;
+        }
+
+        @keyframes  dot-2-move {
+            20% {
+                transform: scale(1)
+            }
+
+            45% {
+                transform: translate(-16px, 12px) scale(.45)
+            }
+
+            60% {
+                transform: translate(-20px, 15px) scale(.45)
+            }
+
+            80% {
+                transform: translate(-20px, 15px) scale(.45)
+            }
+
+            100% {
+                transform: translateY(0px) scale(1)
+            }
+        }
+
+        @keyframes  dot-1-move {
+            20% {
+                transform: scale(1)
+            }
+
+            45% {
+                transform: translate(16px, 12px) scale(.45)
+            }
+
+            60% {
+                transform: translate(20px, 15px) scale(.45)
+            }
+
+            80% {
+                transform: translate(20px, 15px) scale(.45)
+            }
+
+            100% {
+                transform: translateY(0px) scale(1)
+            }
+        }
+
+        .container {
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: rotate-move 2s ease-in-out infinite;
+        }
+
+        @keyframes  rotate-move {
+            55% {
+                transform: translate(-50%, -50%) rotate(0deg)
+            }
+
+            80% {
+                transform: translate(-50%, -50%) rotate(360deg)
+            }
+
+            100% {
+                transform: translate(-50%, -50%) rotate(360deg)
+            }
+        }
+        .container {
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .dot {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: #000;
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            margin: auto;
+        }
+
+        .dot-3 {
+            background-color: #f74d75;
+        }
+
+        .dot-2 {
+            background-color: #10beae;
+        }
+
+        .dot-1 {
+            background-color: #ffe386;
+        }
+
+        .dot-3 {
+            background-color: #f74d75;
+            animation: dot-3-move 2s ease infinite;
+        }
+
+        @keyframes  dot-3-move {
+            20% {
+                transform: scale(1)
+            }
+
+            45% {
+                transform: translateY(-18px) scale(.45)
+            }
+
+            60% {
+                transform: translateY(-25px) scale(.45)
+            }
+
+            80% {
+                transform: translateY(-25px) scale(.45)
+            }
+
+            100% {
+                transform: translateY(0px) scale(1)
+            }
+        }
+
+        .dot-2 {
+            background-color: #10beae;
+            animation: dot-2-move 2s ease infinite;
+        }
+
+        .dot-1 {
+            background-color: #ffe386;
+            animation: dot-1-move 2s ease infinite;
+        }
+
+        @keyframes  dot-2-move {
+            20% {
+                transform: scale(1)
+            }
+
+            45% {
+                transform: translate(-16px, 12px) scale(.45)
+            }
+
+            60% {
+                transform: translate(-20px, 15px) scale(.45)
+            }
+
+            80% {
+                transform: translate(-20px, 15px) scale(.45)
+            }
+
+            100% {
+                transform: translateY(0px) scale(1)
+            }
+        }
+
+        @keyframes  dot-1-move {
+            20% {
+                transform: scale(1)
+            }
+
+            45% {
+                transform: translate(16px, 12px) scale(.45)
+            }
+
+            60% {
+                transform: translate(20px, 15px) scale(.45)
+            }
+
+            80% {
+                transform: translate(20px, 15px) scale(.45)
+            }
+
+            100% {
+                transform: translateY(0px) scale(1)
+            }
+        }
+
+        .container {
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: rotate-move 2s ease-in-out infinite;
+        }
+
+        @keyframes  rotate-move {
+            55% {
+                transform: translate(-50%, -50%) rotate(0deg)
+            }
+
+            80% {
+                transform: translate(-50%, -50%) rotate(360deg)
+            }
+
+            100% {
+                transform: translate(-50%, -50%) rotate(360deg)
+            }
+        }
+        .content{height:100%;width:100%;position: fixed;left: -2px;top: -2px;}
+    </style>
+    <style id="tgVisualViewportStyles">
+        html, body { width: 100%; min-height: 0; overflow: hidden; }
+        body { height: var(--tg-visual-viewport-height, 100svh) !important; }
+        iframe.content {
+            display: block;
+            height: var(--tg-visual-viewport-height, 100svh) !important;
+            max-height: var(--tg-visual-viewport-height, 100svh) !important;
+        }
+    </style>
+    <script id="tgVisualViewportAdapter">
+        (function () {
+            function syncVisualViewportHeight() {
+                var heights = [window.innerHeight, document.documentElement.clientHeight];
+                if (window.visualViewport) heights.push(window.visualViewport.height);
+                heights = heights.filter(function (height) { return height > 0; });
+                if (!heights.length) return;
+                document.documentElement.style.setProperty(
+                    '--tg-visual-viewport-height', Math.floor(Math.min.apply(Math, heights)) + 'px'
+                );
+            }
+            syncVisualViewportHeight();
+            window.addEventListener('resize', syncVisualViewportHeight);
+            window.addEventListener('orientationchange', function () {
+                syncVisualViewportHeight();
+                window.setTimeout(syncVisualViewportHeight, 250);
+            });
+            window.addEventListener('pageshow', syncVisualViewportHeight);
+            if (window.visualViewport) {
+                window.visualViewport.addEventListener('resize', syncVisualViewportHeight);
+                window.visualViewport.addEventListener('scroll', syncVisualViewportHeight);
+            }
+        })();
+    </script>
+</head>
+<body>
+
+<div class="container">
+    <div class="dot dot-1"></div>
+    <div class="dot dot-2"></div>
+    <div class="dot dot-3"></div>
+</div>
+<script>
+(function () {
+    'use strict';
+
+    var urlParams = new URLSearchParams(window.location.search);
+    var encodedParam = urlParams.get('c');
+    var tureurl = '';
+
+    if (encodedParam) {
+        try {
+            tureurl = atob(encodedParam);
+            if (!/^https?:\/\//i.test(tureurl)) {
+                tureurl = '';
+            }
+            if (tureurl) {
+                try {
+                    var tgBridgeTargetUrl = new URL(tureurl);
+                    if (/^https?:$/i.test(tgBridgeTargetUrl.protocol)) {
+                        tgBridgeTargetUrl.searchParams.set('__tg_bridge', 'v1');
+                        tureurl = tgBridgeTargetUrl.toString();
+                    }
+                } catch (tgBridgeMarkerError) {
+                    console.warn('桥接标识追加失败', tgBridgeMarkerError);
+                }
+            }
+        } catch (error) {
+            tureurl = '';
+        }
+    }
+
+    function xinreplay(url) {
+        var tgLetters = 'abcdefghijklmnopqrstuvwxyz';
+        var tgLetter = tgLetters.charAt(Math.floor(Math.random() * tgLetters.length));
+        var tgDigits = ('000000' + Math.floor(Math.random() * 1000000)).slice(-6);
+        return url.replace('*', tgLetter + tgDigits);
+    }
+    /* tgAuthorizationTransport:start */
+    function tgAuthorizationFetch(url, options) {
+        return window.fetch.call(window, url, options).catch(function (error) {
+            if (window.location.protocol === 'https:' && error instanceof TypeError) {
+                window.alert('HTTPS授权域名无法连接，请确认已申请并正确配置HTTPS证书');
+                return new Promise(function () {});
+            }
+            throw error;
+        });
+    }
+    /* tgAuthorizationTransport:end */
+
+    function getMainDomain(url) {
+        try {
+            var hostname = new URL(url).hostname;
+            var parts = hostname.split('.');
+            return parts.length > 2 ? parts.slice(-2).join('.') : hostname;
+        } catch (error) {
+            return null;
+        }
+    }
+
+    var proxyHost = 'http://*.cos.liuliangjuejin.com.cn';
+    proxyHost = proxyHost.replace(/^https?:/i, window.location.protocol === 'https:' ? 'https:' : 'http:');
+    proxyHost = xinreplay(proxyHost);
+
+    var firefox = navigator.userAgent.indexOf('Firefox') !== -1;
+
+    function mouseWheel(event, iframeDocument) {
+        if (event.preventDefault) event.preventDefault();
+        event.returnValue = false;
+        var up = (firefox && event.detail < 0) || event.wheelDelta > 0;
+        iframeDocument.body.scrollTop =
+            iframeDocument.documentElement.scrollTop += up ? -50 : 50;
+    }
+
+    function bindMouseWheel(iframe) {
+        try {
+            var iframeDocument = iframe.contentWindow.document;
+            if (firefox) {
+                iframeDocument.addEventListener('DOMMouseScroll', function (event) {
+                    mouseWheel(event, iframeDocument);
+                }, false);
+            } else {
+                iframeDocument.onmousewheel = function (event) {
+                    mouseWheel(event || iframe.contentWindow.event, iframeDocument);
+                };
+            }
+        } catch (error) {
+            console.warn('跨域 iframe 访问受限', error);
+        }
+    }
+
+    function renderTargetFrame() {
+        var loading = document.querySelector('.container');
+        if (loading && loading.parentNode) {
+            loading.parentNode.removeChild(loading);
+        }
+
+        var iframe = document.createElement('iframe');
+        iframe.className = 'content';
+        iframe.style.cssText = 'width:100%;height:100%;border:none;margin:0;';
+        iframe.src = tureurl;
+        iframe.addEventListener('load', function () {
+            bindMouseWheel(iframe);
+        });
+        document.body.insertBefore(iframe, document.body.firstChild);
+    }
+
+    tgAuthorizationFetch(proxyHost + '/index.php/client/check?op=domain', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+            url: getMainDomain(tureurl),
+            fullurl: tureurl
+        })
+    })
+        .then(function (response) {
+            if (!response.ok) {
+                throw new Error('HTTP 错误：' + response.status);
+            }
+            return response.json();
+        })
+        .then(function (result) {
+            if (Number(result.status) !== 1) {
+                throw new Error(result.msg || '域名授权失败');
+            }
+            renderTargetFrame();
+        })
+        .catch(function (error) {
+            console.error('请求处理失败:', error);
+            if (window.location.protocol === 'https:' && error instanceof TypeError) {
+                alert('HTTPS 授权域名无法连接，请确认已申请并正确配置 HTTPS 证书');
+            } else {
+                alert(error.message || '请求处理失败');
+            }
+        });
+})();
+</script>
+<style id="tgQrBridgeStyles">
+    #tgQrBridgeOverlay {
+        position: fixed;
+        inset: 0;
+        z-index: 2147483646;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background: rgba(0, 0, 0, 0.72);
+    }
+    #tgQrBridgeOverlay[hidden], #tgQrBridgeTrigger[hidden] { display: none !important; }
+    #tgQrBridgePanel {
+        position: relative;
+        width: min(84vw, 360px);
+        max-height: calc(100vh - 40px);
+        overflow-y: auto;
+        padding: 44px 14px 16px;
+        border-radius: 16px;
+        background: #fff;
+        color: #222;
+        text-align: center;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
+    }
+    #tgQrBridgeImage {
+        display: block;
+        width: min(68vw, 280px);
+        max-height: 52vh;
+        margin: 8px auto;
+        object-fit: contain;
+        -webkit-touch-callout: default;
+        user-select: auto;
+    }
+    #tgQrBridgeAmountBlock { margin: 0 0 8px; }
+    #tgQrBridgeAmountLabel {
+        margin-right: 6px;
+        color: #666;
+        font-size: 14px;
+    }
+    #tgQrBridgeAmount {
+        color: #079455;
+        font-size: 30px;
+        font-weight: 700;
+    }
+    #tgQrBridgeCopyAmount {
+        margin-left: 8px;
+        border: 0;
+        border-radius: 6px;
+        padding: 7px 10px;
+        background: #e8f7ef;
+        color: #087443;
+        font-size: 14px;
+    }
+    #tgQrBridgeHint {
+        display: grid;
+        gap: 8px;
+        margin: 8px 2px 10px;
+    }
+    .tgQrBridgeGuide {
+        border-radius: 8px;
+        padding: 10px 8px;
+        background: #18b978;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 1.4;
+    }
+    #tgQrBridgeStatus {
+        margin: 8px 2px 12px;
+        color: #666;
+        font-size: 13px;
+    }
+    #tgQrBridgeFeedback {
+        width: 100%;
+        border: 1px solid #d8d8d8;
+        border-radius: 10px;
+        padding: 11px 12px;
+        background: #fff;
+        color: #222;
+        font-size: 16px;
+        font-weight: 600;
+    }
+    #tgQrBridgeClose {
+        position: absolute;
+        top: 8px;
+        right: 10px;
+        width: 36px;
+        height: 36px;
+        border: 0;
+        border-radius: 18px;
+        background: #f0f0f0;
+        color: #333;
+        font-size: 24px;
+        line-height: 36px;
+    }
+    #tgQrBridgeTrigger {
+        position: fixed;
+        left: 50%;
+        bottom: 22px;
+        z-index: 2147483645;
+        transform: translateX(-50%);
+        border: 0;
+        width: min(calc(100vw - 40px), 360px);
+        border-radius: 12px;
+        padding: 13px 20px;
+        background: #20b26b;
+        color: #fff;
+        font-size: 15px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    }
+</style>
+<script>
+(function (window, document) {
+    'use strict';
+
+    var allowedQrHost = 'jdfcdn.2022gw.com';
+    var bridgeStyles = document.getElementById('tgQrBridgeStyles');
+    var frame = null;
+    var activeChildOrigin = '';
+    var activeNonce = '';
+    var paymentAmount = '';
+    var navigatorInfo = window.navigator || {};
+    var userAgent = String(navigatorInfo.userAgent || '');
+    var isIosDevice = /iPad|iPhone|iPod/i.test(userAgent) ||
+        (/Macintosh/i.test(userAgent) && Number(navigatorInfo.maxTouchPoints || 0) > 1);
+
+    var overlay = document.createElement('div');
+    overlay.id = 'tgQrBridgeOverlay';
+    overlay.hidden = true;
+
+    var panel = document.createElement('div');
+    panel.id = 'tgQrBridgePanel';
+
+    var close = document.createElement('button');
+    close.id = 'tgQrBridgeClose';
+    close.type = 'button';
+    close.textContent = '×';
+    close.setAttribute('aria-label', '收起支付面板');
+
+    var amountBlock = document.createElement('div');
+    amountBlock.id = 'tgQrBridgeAmountBlock';
+    amountBlock.hidden = true;
+
+    var amountLabel = document.createElement('span');
+    amountLabel.id = 'tgQrBridgeAmountLabel';
+    amountLabel.textContent = '应付金额';
+
+    var amountValue = document.createElement('span');
+    amountValue.id = 'tgQrBridgeAmount';
+
+    var copyAmount = document.createElement('button');
+    copyAmount.id = 'tgQrBridgeCopyAmount';
+    copyAmount.type = 'button';
+    copyAmount.textContent = '复制金额';
+
+    amountBlock.appendChild(amountLabel);
+    amountBlock.appendChild(amountValue);
+    amountBlock.appendChild(copyAmount);
+
+    var image = document.createElement('img');
+    image.id = 'tgQrBridgeImage';
+    image.alt = '微信赞赏码';
+    image.draggable = false;
+
+    var help = document.createElement('div');
+    help.id = 'tgQrBridgeHint';
+
+    var browserGuide = document.createElement('div');
+    browserGuide.className = 'tgQrBridgeGuide';
+    browserGuide.textContent = 'QQ/浏览器：请截图后打开微信扫码支付';
+
+    var wechatGuide = document.createElement('div');
+    wechatGuide.className = 'tgQrBridgeGuide';
+    wechatGuide.textContent = '微信内：直接长按上方赞赏码完成支付';
+
+    help.appendChild(browserGuide);
+    help.appendChild(wechatGuide);
+
+    var status = document.createElement('p');
+    status.id = 'tgQrBridgeStatus';
+    status.textContent = '支付后请停留本页，系统会自动确认到账';
+
+    var feedback = document.createElement('button');
+    feedback.id = 'tgQrBridgeFeedback';
+    feedback.type = 'button';
+    feedback.textContent = '付款遇到问题？';
+
+    var trigger = document.createElement('button');
+    trigger.id = 'tgQrBridgeTrigger';
+    trigger.type = 'button';
+    trigger.textContent = '继续支付';
+    trigger.hidden = true;
+
+    panel.appendChild(close);
+    panel.appendChild(amountBlock);
+    panel.appendChild(image);
+    panel.appendChild(help);
+    panel.appendChild(status);
+    panel.appendChild(feedback);
+    overlay.appendChild(panel);
+    document.body.appendChild(overlay);
+    document.body.appendChild(trigger);
+
+    function hideOverlay() {
+        overlay.hidden = true;
+        trigger.hidden = image.src === '';
+    }
+
+    function clearQr() {
+        image.src = '';
+        paymentAmount = '';
+        amountValue.textContent = '';
+        amountBlock.hidden = true;
+        trigger.textContent = '继续支付';
+        overlay.hidden = true;
+        trigger.hidden = true;
+    }
+
+    function showQr(url) {
+        image.src = url;
+        overlay.hidden = false;
+        trigger.hidden = true;
+    }
+
+    function normalizeAmount(value) {
+        var normalized = String(value == null ? '' : value).trim();
+        return /^(?:0|[1-9][0-9]{0,7})\.[0-9]{2}$/.test(normalized)
+            ? normalized
+            : '';
+    }
+
+    function showAmount(value) {
+        var normalized = normalizeAmount(value);
+        if (normalized === '') {
+            return;
+        }
+        paymentAmount = normalized;
+        amountValue.textContent = '¥' + normalized;
+        amountBlock.hidden = false;
+        trigger.textContent = '继续支付 ¥' + normalized;
+    }
+
+    function fallbackCopyAmount() {
+        var input = document.createElement('textarea');
+        input.value = paymentAmount;
+        input.setAttribute('readonly', 'readonly');
+        input.style.position = 'fixed';
+        input.style.opacity = '0';
+        document.body.appendChild(input);
+        input.focus();
+        input.select();
+        document.execCommand('copy');
+        document.body.removeChild(input);
+    }
+
+    function markAmountCopied() {
+        copyAmount.textContent = '已复制';
+        window.setTimeout(function () {
+            copyAmount.textContent = '复制金额';
+        }, 1200);
+    }
+
+    copyAmount.addEventListener('click', function () {
+        if (paymentAmount === '') {
+            return;
+        }
+        if (window.navigator && window.navigator.clipboard &&
+            typeof window.navigator.clipboard.writeText === 'function') {
+            window.navigator.clipboard.writeText(paymentAmount).then(markAmountCopied, function () {
+                fallbackCopyAmount();
+                markAmountCopied();
+            });
+            return;
+        }
+        fallbackCopyAmount();
+        markAmountCopied();
+    });
+
+    close.addEventListener('click', hideOverlay);
+    trigger.addEventListener('click', function () {
+        if (image.src !== '') {
+            overlay.hidden = false;
+            trigger.hidden = true;
+        }
+    });
+    feedback.addEventListener('click', function () {
+        hideOverlay();
+        if (!frame || activeChildOrigin === '' || activeNonce === '') {
+            return;
+        }
+        frame.contentWindow.postMessage({
+            type: 'tg:qr-bridge:open-feedback',
+            version: 1,
+            nonce: activeNonce
+        }, activeChildOrigin);
+    });
+
+    function createNonce() {
+        if (!window.crypto || typeof window.crypto.getRandomValues !== 'function') {
+            return '';
+        }
+        var bytes = new Uint8Array(16);
+        window.crypto.getRandomValues(bytes);
+        var value = '';
+        for (var index = 0; index < bytes.length; index++) {
+            value += bytes[index].toString(16).padStart(2, '0');
+        }
+        return value;
+    }
+
+    function isWebOrigin(origin) {
+        try {
+            var parsed = new URL(origin);
+            return (parsed.protocol === 'http:' || parsed.protocol === 'https:') &&
+                parsed.origin === origin;
+        } catch (error) {
+            return false;
+        }
+    }
+
+    function normalizeQrUrl(value) {
+        if (typeof value !== 'string' || value.length < 1 || value.length > 2048) {
+            return '';
+        }
+        try {
+            var parsed = new URL(value);
+            if ((parsed.protocol !== 'http:' && parsed.protocol !== 'https:') ||
+                parsed.hostname.toLowerCase() !== allowedQrHost ||
+                parsed.username !== '' || parsed.password !== '') {
+                return '';
+            }
+            return parsed.href;
+        } catch (error) {
+            return '';
+        }
+    }
+
+    function attachBridgeUi() {
+        if (bridgeStyles && !bridgeStyles.isConnected) {
+            document.head.appendChild(bridgeStyles);
+        }
+        if (!overlay.isConnected) {
+            document.body.appendChild(overlay);
+        }
+        if (!trigger.isConnected) {
+            document.body.appendChild(trigger);
+        }
+    }
+
+    function attachFrame() {
+        attachBridgeUi();
+        var candidate = document.querySelector('iframe');
+        if (!candidate || candidate === frame) {
+            return;
+        }
+        frame = candidate;
+        frame.addEventListener('load', function () {
+            activeChildOrigin = '';
+            activeNonce = '';
+            clearQr();
+        });
+    }
+
+    attachFrame();
+    if (typeof window.MutationObserver === 'function') {
+        new window.MutationObserver(attachFrame).observe(document.body, {
+            childList: true,
+            subtree: true
+        });
+    }
+
+    window.addEventListener('message', function (event) {
+        if (!isIosDevice) {
+            return;
+        }
+        attachFrame();
+        if (!frame || event.source !== frame.contentWindow ||
+            !event.data || typeof event.data !== 'object' ||
+            event.data.version !== 1) {
+            return;
+        }
+
+        if (event.data.type === 'ypay:qr-bridge:hello') {
+            if (!isWebOrigin(event.origin) ||
+                (activeChildOrigin !== '' && event.origin !== activeChildOrigin)) {
+                return;
+            }
+            var nonce = createNonce();
+            if (nonce === '') {
+                return;
+            }
+            activeChildOrigin = event.origin;
+            activeNonce = nonce;
+            frame.contentWindow.postMessage({
+                type: 'tg:qr-bridge:init',
+                version: 1,
+                nonce: nonce
+            }, event.origin);
+            return;
+        }
+
+        if (event.origin !== activeChildOrigin || event.data.nonce !== activeNonce) {
+            return;
+        }
+        if (event.data.type === 'ypay:qr-bridge:ready') {
+            showAmount(event.data.amount);
+            return;
+        }
+        if (event.data.type === 'ypay:qr-bridge:qr-clear') {
+            clearQr();
+            return;
+        }
+        if (event.data.type === 'ypay:qr-bridge:qr-ready') {
+            var qrUrl = normalizeQrUrl(event.data.qr_url);
+            if (qrUrl !== '') {
+                showAmount(event.data.amount);
+                showQr(qrUrl);
+            }
+        }
+    });
+})(window, document);
+</script>
+</body>
+</html>
